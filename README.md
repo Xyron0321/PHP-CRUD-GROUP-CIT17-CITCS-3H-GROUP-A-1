@@ -1,0 +1,42 @@
+# Student Management System
+
+## Project Description
+A web-based Student Management System developed
+using PHP and MySQL. The system allows users to
+add, view, search, update, and delete student records.
+
+## Features
+- Add new student records
+- Display student records
+- Search students
+- Update student information
+- Delete student records with confirmation
+- Required field validation
+- Duplicate student number and email validation
+- Email format validation
+- PDO prepared statements
+
+## Technologies Used
+- PHP
+- MySQL
+- HTML
+- CSS
+- Bootstrap 5
+- XAMPP
+- Visual Studio Code
+
+## Installation
+1. Install XAMPP.
+2. Start Apache and MySQL.
+3. Place the php-crud folder inside htdocs.
+4. Open phpMyAdmin.
+5. Create a database named student_management.
+6. Import student_management.sql into the database.
+7. Open http://localhost/php-crud/ in your browser.
+
+## Developer
+Xyron Garcia
+Dave Cayat
+
+## Project Type
+Group Project
