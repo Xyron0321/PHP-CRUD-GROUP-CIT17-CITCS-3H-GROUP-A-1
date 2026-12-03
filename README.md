@@ -34,9 +34,16 @@ add, view, search, update, and delete student records.
 6. Import student_management.sql into the database.
 7. Open http://localhost/php-crud/ in your browser.
 
-## Developer
-Xyron Garcia
-Dave Cayat
+## Group Information
+Section: CIT17 CITCS 3H GROUP A
+Group Number: 1
+
+## Group Members
+- Xyron Garcia
+- Dave Cayat
 
 ## Project Type
 Group Project
+
+## GitHub Repository
+https://github.com/Xyron0321/PHP-CRUD-GROUP-CIT17-CITCS-3H-GROUP-A-1
