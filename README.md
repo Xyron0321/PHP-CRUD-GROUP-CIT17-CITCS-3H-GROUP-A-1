@@ -42,6 +42,10 @@ Group Number: 1
 - Xyron Garcia
 - Dave Cayat
 
+## Assigned Responsibilities
+- Xyron Garcia - Database, CREATE, READ and SEARCH.
+- Dave Cayat - UPDATE, DELETE and Integration.
+
 ## Project Type
 Group Project
 
