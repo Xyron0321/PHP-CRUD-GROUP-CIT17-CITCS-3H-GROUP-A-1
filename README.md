@@ -51,3 +51,16 @@ Group Project
 
 ## GitHub Repository
 https://github.com/Xyron0321/PHP-CRUD-GROUP-CIT17-CITCS-3H-GROUP-A-1
+
+## Testing Documentation
+
+| Function | Test Result |
+|---|---|
+| Database Connection | Passed |
+| Create Student | Passed |
+| Display Records | Passed |
+| Search Student | Passed |
+| Update Student | Passed |
+| Delete Student | Passed |
+
+All CRUD functions were tested locally using XAMPP.
